@@ -1,0 +1,202 @@
+
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background-color: #f9faff;
+  color: #333;
+}
+
+header {
+  background-color: #4a148c;
+  color: white;
+  text-align: center;
+  padding-bottom: 10px;
+}
+
+.barra-superior {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 30px;
+}
+
+.logo-minedu, .logo-instituto {
+  width: 70px;
+  height: auto;
+  border-radius: 10px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  background-color: #6a1b9a;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ffd54f;
+}
+
+/* ======== HERO ======== */
+.hero {
+  background: linear-gradient(180deg, #d1c4e9, #ede7f6);
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.contenido-hero h2 {
+  color: #311b92;
+  font-size: 1.6rem;
+}
+
+.contenido-hero p {
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+.boton {
+  background-color: #5e35b1;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.boton:hover {
+  background-color: #4527a0;
+}
+
+/* ======== SECCIONES ======== */
+.seccion {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.seccion h2 {
+  color: #4a148c;
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.seccion p {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  max-width: 700px;
+  margin: 0 auto 10px;
+}
+
+.img-instituto {
+  width: 80%;
+  max-width: 500px;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.2);
+  margin-bottom: 15px;
+}
+
+/* ======== MULTIMEDIA ======== */
+.multimedia {
+  background: linear-gradient(180deg, #f5f0ff, #e0e7ff);
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+}
+
+.media-contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.bloque-audio, .bloque-video {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  width: 300px;
+  transition: transform 0.3s;
+}
+
+.bloque-audio:hover, .bloque-video:hover {
+  transform: translateY(-4px);
+}
+
+audio, video {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.2);
+}
+
+/* ======== CONTACTO ======== */
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+input, textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+button {
+  background-color: #4a148c;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #6a1b9a;
+}
+
+/* ======== FOOTER ======== */
+footer {
+  background-color: #4a148c;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 0.8rem;
+  margin-top: 20px;
+}
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 600px) {
+  .barra-superior {
+    flex-direction: column;
+  }
+
+  .logo-minedu, .logo-instituto {
+    width: 60px;
+  }
+
+  nav ul {
+    flex-direction: column;
+  }
+
+  .bloque-audio, .bloque-video {
+    width: 90%;
+  }
+}
+
